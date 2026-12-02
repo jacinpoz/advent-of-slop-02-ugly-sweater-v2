@@ -3,20 +3,37 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <title>Ugly sweaters of Moria</title>
+    <meta name="description" content="Knit a random ugly Christmas sweater with Gandalf facing the Balrog on the bridge in Moria." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Ugly sweaters of Moria" />
+    <meta property="og:description" content="Knit a random ugly Christmas sweater with Gandalf facing the Balrog on the bridge in Moria." />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <script type="module" src="./src/badge.ts"></script>
     <script type="module" src="./src/main.ts"></script>
   </head>
   <body>
     <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
-    <advent-badge day="1" name="Living fishtank"></advent-badge>
-    <main id="app"></main>
+    <advent-badge day="2" name="Ugly sweater"></advent-badge>
+    <main>
+      <canvas id="sweater" role="img" aria-label="A knitted sweater"></canvas>
+      <header class="intro">
+        <h1>Ugly sweaters of Moria</h1>
+        <p>Every sweater is knitted fresh: Gandalf, the Balrog and the bridge, in whatever wool came out of the bag.</p>
+      </header>
+      <section class="controls">
+        <button id="knit" type="button">Knit another sweater</button>
+        <div class="secondary">
+          <button id="download" type="button">Download PNG</button>
+          <button id="copy" type="button">Copy link</button>
+        </div>
+        <p class="label" id="number"></p>
+        <p id="caption" aria-live="polite"></p>
+      </section>
+      <footer>Fan art of Tolkien’s Moria, knitted in the browser. Not affiliated with the Tolkien Estate or any film studio.</footer>
+    </main>
   </body>
 </html>
